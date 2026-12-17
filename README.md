@@ -1,21 +1,36 @@
-<p align="center">
-  <img alt="Hi, I'm Elliot! Microsoft MVP for Copilot Studio. I build agents that ship. Based in Lausanne, Switzerland." src="assets/typing.svg" width="100%">
-</p>
-
-## I build AI agents that survive contact with real users
-
-```
-I design agents in Copilot Studio and Microsoft Foundry,
-automate with the Power Platform, and write
-Model Context Protocol (MCP) servers so AI assistants
-can safely use real systems.
-Learn more about me:
-```
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
   <img alt="Elliot Margot, Microsoft MVP for Microsoft 365 Copilot and Copilot Studio" src="assets/header-light.svg" width="100%">
 </picture>
+
+<p align="center">
+  <img alt="Hi, I'm Elliot! Microsoft MVP for Copilot Studio. Agents on Copilot Studio and Foundry. I build agents that ship. Based in Lausanne, Switzerland." src="assets/typing.svg" width="100%">
+</p>
+
+## I teach AI agents to do real work 🤖⚡
+
+```
+I build agents in Copilot Studio and Microsoft Foundry,
+wire them into the Power Platform, and write
+Model Context Protocol (MCP) servers so AI assistants
+can touch real systems without breaking them.
+Mostly. Here's a normal Tuesday:
+```
+
+<p align="center">
+  <img alt="A terminal: an agent fixes a failed flow, publishes a helpdesk agent to Teams, then runs out of coffee and escalates to Elliot." src="assets/terminal.svg" width="100%">
+</p>
+
+<p align="center">
+  <img alt="Copilot Studio" src="https://img.shields.io/badge/Copilot_Studio-2A3B4E?style=flat-square&logo=microsoft&logoColor=white">
+  <img alt="Microsoft Foundry" src="https://img.shields.io/badge/Microsoft_Foundry-2A3B4E?style=flat-square&logo=microsoftazure&logoColor=white">
+  <img alt="Microsoft 365 Copilot" src="https://img.shields.io/badge/Microsoft_365_Copilot-2A3B4E?style=flat-square&logo=microsoft&logoColor=white">
+  <img alt="Power Platform" src="https://img.shields.io/badge/Power_Platform-2A3B4E?style=flat-square&logo=powerautomate&logoColor=white">
+  <img alt="Model Context Protocol" src="https://img.shields.io/badge/Model_Context_Protocol-F26F21?style=flat-square&logo=anthropic&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-F26F21?style=flat-square&logo=python&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-F26F21?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-F26F21?style=flat-square&logo=gnometerminal&logoColor=white">
+</p>
 
 <details>
   <summary><b>Building</b> 🛠️</summary>
@@ -36,13 +51,13 @@ class Building(Elliot):
 
     def open_source(self):
         self.mcp_servers = {
-            "power-platform-mcp": "Create, run and debug flows and build Copilot Studio agents",
-            "deckproof-mcp": "Spec-clean PowerPoint slides from your own template",
-            "forecast-mcp": "Monte Carlo forecasts for timelines and costs, fully local",
-            "powerplatform-solution-mcp": "Talk live to a Power Platform solution .zip",
+            "power-platform-mcp": "Claude builds and debugs your flows and agents",
+            "deckproof-mcp": "Your PowerPoint template in, spec-clean slides out",
+            "forecast-mcp": "Monte Carlo dates and budgets, so 'two weeks' comes with odds",
+            "powerplatform-solution-mcp": "Chat with a Power Platform solution .zip",
         }
-        self.governance = "agent-preflight"      # attack paths, privileges and cost, before shipping
-        self.agents = "free-m365-copilot-agents" # ready-to-import declarative agents, English and French
+        self.governance = "agent-preflight"      # checks an agent before it takes off
+        self.freebies = "free-m365-copilot-agents"  # import in Teams, done
 
     def community(self):
         self.labs = ("advent-2026-labs", "lab-agent-accueil", "stop-reading-dashboards-demo")
@@ -61,11 +76,12 @@ class Myself(Person):
         super().__init__()
 
     def life(self):
-        self.languages = ["English", "French", "German"]
-        self.location = Lausanne
+        self.languages = ["English", "French", "German"]  # all native, pick one
+        self.location = Lausanne                         # yes, the lake view helps
         self.award = "Microsoft Most Valuable Professional (MVP), Microsoft 365 Copilot & Copilot Studio"
         self.fun_fact = ("I once told a CEO I learn fast. He laughed and said everyone says that. "
                          "Two years later Microsoft named me an MVP.")
+        self.fuel = "coffee"                             # see terminal above
 
     def contact(self):
         self.website = "https://www.e-margot.ch"
@@ -74,3 +90,10 @@ class Myself(Person):
 ```
 </details>
 <br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OwnOptic/OwnOptic/output/snake-dark.svg">
+  <img alt="A snake eating Elliot's contribution graph" src="https://raw.githubusercontent.com/OwnOptic/OwnOptic/output/snake-light.svg" width="100%">
+</picture>
+
+<p align="center"><sub>⭐ If one of my agents saved you an hour, a star makes my day.</sub></p>
