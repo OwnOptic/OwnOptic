@@ -1,21 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="494" viewBox="0 0 900 494">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="480" viewBox="0 0 900 480">
 <style>
 text { font: 19px 'Segoe UI', Inter, Helvetica, Arial, sans-serif }
-@keyframes message0 { 0%, 0.0% { opacity: 0 } 2.0%, 97% { opacity: 1 } 100% { opacity: 0 } }
-.message0 { animation: message0 16s infinite }
-@keyframes message1 { 0%, 11.2% { opacity: 0 } 13.2%, 97% { opacity: 1 } 100% { opacity: 0 } }
-.message1 { animation: message1 16s infinite }
-@keyframes message2 { 0%, 28.1% { opacity: 0 } 30.1%, 97% { opacity: 1 } 100% { opacity: 0 } }
-.message2 { animation: message2 16s infinite }
-@keyframes message3 { 0%, 36.2% { opacity: 0 } 38.2%, 97% { opacity: 1 } 100% { opacity: 0 } }
-.message3 { animation: message3 16s infinite }
-@keyframes message4 { 0%, 50.0% { opacity: 0 } 52.0%, 97% { opacity: 1 } 100% { opacity: 0 } }
-.message4 { animation: message4 16s infinite }
-@keyframes message5 { 0%, 57.5% { opacity: 0 } 59.5%, 97% { opacity: 1 } 100% { opacity: 0 } }
-.message5 { animation: message5 16s infinite }
+@keyframes message0 { 0%, 0.00% { opacity: 0 } 1.28%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message0 { animation: message0 31.2s infinite }
+@keyframes message1 { 0%, 4.49% { opacity: 0 } 5.77%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message1 { animation: message1 31.2s infinite }
+@keyframes message2 { 0%, 18.59% { opacity: 0 } 19.87%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message2 { animation: message2 31.2s infinite }
+@keyframes message3 { 0%, 23.08% { opacity: 0 } 24.36%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message3 { animation: message3 31.2s infinite }
+@keyframes message4 { 0%, 31.09% { opacity: 0 } 32.37%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message4 { animation: message4 31.2s infinite }
+@keyframes message5 { 0%, 35.58% { opacity: 0 } 36.86%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message5 { animation: message5 31.2s infinite }
+@keyframes message6 { 0%, 43.59% { opacity: 0 } 44.87%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message6 { animation: message6 31.2s infinite }
+@keyframes message7 { 0%, 48.08% { opacity: 0 } 49.36%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message7 { animation: message7 31.2s infinite }
+@keyframes message8 { 0%, 62.18% { opacity: 0 } 63.46%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message8 { animation: message8 31.2s infinite }
+@keyframes message9 { 0%, 66.67% { opacity: 0 } 67.95%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message9 { animation: message9 31.2s infinite }
+@keyframes message10 { 0%, 74.68% { opacity: 0 } 75.96%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message10 { animation: message10 31.2s infinite }
+@keyframes message11 { 0%, 79.17% { opacity: 0 } 80.45%, 98% { opacity: 1 } 100% { opacity: 0 } }
+.message11 { animation: message11 31.2s infinite }
+@keyframes scroll { 0% { transform: translateY(0) }
+43.59% { transform: translateY(-0px) }
+44.87% { transform: translateY(-62px) }
+48.08% { transform: translateY(-62px) }
+49.36% { transform: translateY(-152px) }
+62.18% { transform: translateY(-152px) }
+63.46% { transform: translateY(-214px) }
+66.67% { transform: translateY(-214px) }
+67.95% { transform: translateY(-276px) }
+74.68% { transform: translateY(-276px) }
+75.96% { transform: translateY(-338px) }
+79.17% { transform: translateY(-338px) }
+80.45% { transform: translateY(-400px) }
+100% { transform: translateY(-400px) } }
+.scroll { transform: translateY(-400px); animation: scroll 31.2s infinite }
 @media (prefers-reduced-motion: reduce) { g { animation: none !important } }
 </style>
-<rect x="1" y="1" width="898" height="492" rx="16" fill="#FFFFFF" stroke="#D5DBE2" stroke-width="2"/>
+<clipPath id="window"><rect y="65" width="900" height="413"/></clipPath>
+<rect x="1" y="1" width="898" height="478" rx="16" fill="#FFFFFF" stroke="#D5DBE2" stroke-width="2"/>
 <svg x="33.0" y="19.0" width="30" height="30" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
   <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
   <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
@@ -57,12 +85,13 @@ text { font: 19px 'Segoe UI', Inter, Helvetica, Arial, sans-serif }
 </svg>
 <text x="74" y="41" style="font-weight: 600" fill="#2A3B4E">A normal Tuesday with Copilot</text>
 <path d="M1 64 H899" stroke="#D5DBE2" stroke-width="2"/>
+<g clip-path="url(#window)"><g class="scroll">
 <g class="message0">
-<rect x="429" y="82" width="439" height="46" rx="14" fill="#C2500D"/>
-<text x="447" y="112" fill="#FFFFFF">My flow failed at 3 in the morning. Again.</text>
+<rect x="429" y="80" width="439" height="46" rx="14" fill="#C2500D"/>
+<text x="447" y="110" fill="#FFFFFF">My flow failed at 3 in the morning. Again.</text>
 </g>
 <g class="message1">
-<svg x="36.0" y="151.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
+<svg x="36.0" y="149.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
   <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
   <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
   <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint2_linear_56201_15503)"></path>
@@ -101,16 +130,16 @@ text { font: 19px 'Segoe UI', Inter, Helvetica, Arial, sans-serif }
     </linearGradient>
   </defs>
 </svg>
-<rect x="84" y="144" width="535" height="74" rx="14" fill="#F1F4F7"/>
-<text x="102" y="174" fill="#2A3B4E">Found it: SharePoint throttled the trigger.</text>
-<text x="102" y="202" fill="#2A3B4E">I added a retry policy and ran it again. ✅ Succeeded</text>
+<rect x="84" y="142" width="535" height="74" rx="14" fill="#F1F4F7"/>
+<text x="102" y="172" fill="#2A3B4E">Found it: SharePoint throttled the trigger.</text>
+<text x="102" y="200" fill="#2A3B4E">I added a retry policy and ran it again. ✅ Succeeded</text>
 </g>
 <g class="message2">
-<rect x="429" y="234" width="439" height="46" rx="14" fill="#C2500D"/>
-<text x="447" y="264" fill="#FFFFFF">Nice. Publish the helpdesk agent to Teams.</text>
+<rect x="429" y="232" width="439" height="46" rx="14" fill="#C2500D"/>
+<text x="447" y="262" fill="#FFFFFF">Nice. Publish the helpdesk agent to Teams.</text>
 </g>
 <g class="message3">
-<svg x="36.0" y="303.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
+<svg x="36.0" y="301.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
   <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
   <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
   <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint2_linear_56201_15503)"></path>
@@ -149,15 +178,15 @@ text { font: 19px 'Segoe UI', Inter, Helvetica, Arial, sans-serif }
     </linearGradient>
   </defs>
 </svg>
-<rect x="84" y="296" width="526" height="46" rx="14" fill="#F1F4F7"/>
-<text x="102" y="326" fill="#2A3B4E">Done 🚀 People are already asking it about printers.</text>
+<rect x="84" y="294" width="526" height="46" rx="14" fill="#F1F4F7"/>
+<text x="102" y="324" fill="#2A3B4E">Done 🚀 People are already asking it about printers.</text>
 </g>
 <g class="message4">
-<rect x="698" y="358" width="170" height="46" rx="14" fill="#C2500D"/>
-<text x="716" y="388" fill="#FFFFFF">And my coffee?</text>
+<rect x="554" y="356" width="314" height="46" rx="14" fill="#C2500D"/>
+<text x="572" y="386" fill="#FFFFFF">Is it any good with printers?</text>
 </g>
 <g class="message5">
-<svg x="36.0" y="427.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
+<svg x="36.0" y="425.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
   <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
   <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
   <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint2_linear_56201_15503)"></path>
@@ -196,7 +225,150 @@ text { font: 19px 'Segoe UI', Inter, Helvetica, Arial, sans-serif }
     </linearGradient>
   </defs>
 </svg>
-<rect x="84" y="420" width="487" height="46" rx="14" fill="#F1F4F7"/>
-<text x="102" y="450" fill="#2A3B4E">Connecting to the coffee machine ... ☕ Brewing.</text>
+<rect x="84" y="418" width="516" height="46" rx="14" fill="#F1F4F7"/>
+<text x="102" y="448" fill="#2A3B4E">&quot;Is it plugged in?&quot; solved 9 tickets out of 10. 🖨️</text>
 </g>
+<g class="message6">
+<rect x="573" y="480" width="295" height="46" rx="14" fill="#C2500D"/>
+<text x="591" y="510" fill="#FFFFFF">Summarize my unread emails.</text>
+</g>
+<g class="message7">
+<svg x="36.0" y="549.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
+  <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
+  <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
+  <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint2_linear_56201_15503)"></path>
+  <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint3_linear_56201_15503)"></path>
+  <path d="M18.498 44H34.5374C39.12 44 41.8696 37.9424 43.7027 31.8848C45.8744 24.7081 48.7161 15.1098 40.4948 15.1098H33.5693C31.4996 15.1098 29.6827 16.4784 29.114 18.4684C27.9098 22.6817 25.7996 30.032 24.142 35.6273C23.2996 38.4708 22.598 40.9127 21.5212 42.4335C20.9175 43.286 19.9113 44 18.498 44Z" fill="url(#copilot-paint4_radial_56201_15503)"></path>
+  <path d="M18.498 44H34.5374C39.12 44 41.8696 37.9424 43.7027 31.8848C45.8744 24.7081 48.7161 15.1098 40.4948 15.1098H33.5693C31.4996 15.1098 29.6827 16.4784 29.114 18.4684C27.9098 22.6817 25.7996 30.032 24.142 35.6273C23.2996 38.4708 22.598 40.9127 21.5212 42.4335C20.9175 43.286 19.9113 44 18.498 44Z" fill="url(#copilot-paint5_linear_56201_15503)"></path>
+  <defs>
+    <radialGradient id="copilot-paint0_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(38.005 20.5144) rotate(-129.304) scale(17.3033 16.2706)">
+      <stop offset="0.0955758" stop-color="#00AEFF"></stop>
+      <stop offset="0.773185" stop-color="#2253CE"></stop>
+      <stop offset="1" stop-color="#0736C4"></stop>
+    </radialGradient>
+    <radialGradient id="copilot-paint1_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.1215 32.8171) rotate(51.84) scale(15.9912 15.5119)">
+      <stop stop-color="#FFB657"></stop>
+      <stop offset="0.633728" stop-color="#FF5F3D"></stop>
+      <stop offset="0.923392" stop-color="#C02B3C"></stop>
+    </radialGradient>
+    <linearGradient id="copilot-paint2_linear_56201_15503" x1="12.5" y1="7.5" x2="14.7884" y2="33.9751" gradientUnits="userSpaceOnUse">
+      <stop offset="0.156162" stop-color="#0D91E1"></stop>
+      <stop offset="0.487484" stop-color="#52B471"></stop>
+      <stop offset="0.652394" stop-color="#98BD42"></stop>
+      <stop offset="0.937361" stop-color="#FFC800"></stop>
+    </linearGradient>
+    <linearGradient id="copilot-paint3_linear_56201_15503" x1="14.5" y1="4" x2="15.7496" y2="32.8852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3DCBFF"></stop>
+      <stop offset="0.246674" stop-color="#0588F7" stop-opacity="0"></stop>
+    </linearGradient>
+    <radialGradient id="copilot-paint4_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(41.3187 12.2813) rotate(109.274) scale(38.3873 45.9867)">
+      <stop offset="0.0661714" stop-color="#8C48FF"></stop>
+      <stop offset="0.5" stop-color="#F2598A"></stop>
+      <stop offset="0.895833" stop-color="#FFB152"></stop>
+    </radialGradient>
+    <linearGradient id="copilot-paint5_linear_56201_15503" x1="42.5859" y1="13.346" x2="42.5695" y2="21.2147" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0581535" stop-color="#F8ADFA"></stop>
+      <stop offset="0.708063" stop-color="#A86EDD" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+<rect x="84" y="542" width="574" height="74" rx="14" fill="#F1F4F7"/>
+<text x="102" y="572" fill="#2A3B4E">148 emails, 3 need you.</text>
+<text x="102" y="600" fill="#2A3B4E">The other 145 are people replying &quot;Thanks!&quot; to everyone.</text>
+</g>
+<g class="message8">
+<rect x="429" y="632" width="439" height="46" rx="14" fill="#C2500D"/>
+<text x="447" y="662" fill="#FFFFFF">Who named this flow &quot;final_v2_REAL_final&quot;?</text>
+</g>
+<g class="message9">
+<svg x="36.0" y="701.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
+  <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
+  <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
+  <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint2_linear_56201_15503)"></path>
+  <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint3_linear_56201_15503)"></path>
+  <path d="M18.498 44H34.5374C39.12 44 41.8696 37.9424 43.7027 31.8848C45.8744 24.7081 48.7161 15.1098 40.4948 15.1098H33.5693C31.4996 15.1098 29.6827 16.4784 29.114 18.4684C27.9098 22.6817 25.7996 30.032 24.142 35.6273C23.2996 38.4708 22.598 40.9127 21.5212 42.4335C20.9175 43.286 19.9113 44 18.498 44Z" fill="url(#copilot-paint4_radial_56201_15503)"></path>
+  <path d="M18.498 44H34.5374C39.12 44 41.8696 37.9424 43.7027 31.8848C45.8744 24.7081 48.7161 15.1098 40.4948 15.1098H33.5693C31.4996 15.1098 29.6827 16.4784 29.114 18.4684C27.9098 22.6817 25.7996 30.032 24.142 35.6273C23.2996 38.4708 22.598 40.9127 21.5212 42.4335C20.9175 43.286 19.9113 44 18.498 44Z" fill="url(#copilot-paint5_linear_56201_15503)"></path>
+  <defs>
+    <radialGradient id="copilot-paint0_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(38.005 20.5144) rotate(-129.304) scale(17.3033 16.2706)">
+      <stop offset="0.0955758" stop-color="#00AEFF"></stop>
+      <stop offset="0.773185" stop-color="#2253CE"></stop>
+      <stop offset="1" stop-color="#0736C4"></stop>
+    </radialGradient>
+    <radialGradient id="copilot-paint1_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.1215 32.8171) rotate(51.84) scale(15.9912 15.5119)">
+      <stop stop-color="#FFB657"></stop>
+      <stop offset="0.633728" stop-color="#FF5F3D"></stop>
+      <stop offset="0.923392" stop-color="#C02B3C"></stop>
+    </radialGradient>
+    <linearGradient id="copilot-paint2_linear_56201_15503" x1="12.5" y1="7.5" x2="14.7884" y2="33.9751" gradientUnits="userSpaceOnUse">
+      <stop offset="0.156162" stop-color="#0D91E1"></stop>
+      <stop offset="0.487484" stop-color="#52B471"></stop>
+      <stop offset="0.652394" stop-color="#98BD42"></stop>
+      <stop offset="0.937361" stop-color="#FFC800"></stop>
+    </linearGradient>
+    <linearGradient id="copilot-paint3_linear_56201_15503" x1="14.5" y1="4" x2="15.7496" y2="32.8852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3DCBFF"></stop>
+      <stop offset="0.246674" stop-color="#0588F7" stop-opacity="0"></stop>
+    </linearGradient>
+    <radialGradient id="copilot-paint4_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(41.3187 12.2813) rotate(109.274) scale(38.3873 45.9867)">
+      <stop offset="0.0661714" stop-color="#8C48FF"></stop>
+      <stop offset="0.5" stop-color="#F2598A"></stop>
+      <stop offset="0.895833" stop-color="#FFB152"></stop>
+    </radialGradient>
+    <linearGradient id="copilot-paint5_linear_56201_15503" x1="42.5859" y1="13.346" x2="42.5695" y2="21.2147" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0581535" stop-color="#F8ADFA"></stop>
+      <stop offset="0.708063" stop-color="#A86EDD" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+<rect x="84" y="694" width="458" height="46" rx="14" fill="#F1F4F7"/>
+<text x="102" y="724" fill="#2A3B4E">You did. On a Friday, at 6 in the evening. 👀</text>
+</g>
+<g class="message10">
+<rect x="400" y="756" width="468" height="46" rx="14" fill="#C2500D"/>
+<text x="418" y="786" fill="#FFFFFF">Let&#x27;s never speak of it again. And my coffee?</text>
+</g>
+<g class="message11">
+<svg x="36.0" y="825.0" width="32" height="32" viewBox="0 0 48 48" fill="none" fill-rule="evenodd">
+  <path d="M34.1423 7.32501C33.5634 5.35387 31.7547 4 29.7003 4L28.3488 4C26.1142 4 24.1985 5.59611 23.7952 7.79398L21.4805 20.4072L22.0549 18.4419C22.6319 16.4679 24.4419 15.1111 26.4986 15.1111H34.3524L37.6462 16.3942L40.8213 15.1111H39.8946C37.8401 15.1111 36.0315 13.7572 35.4525 11.7861L34.1423 7.32501Z" fill="url(#copilot-paint0_radial_56201_15503)"></path>
+  <path d="M14.3307 40.656C14.9032 42.6366 16.7165 44 18.7783 44H21.6486C24.1592 44 26.2122 41.999 26.2767 39.4893L26.5893 27.3271L25.9354 29.5602C25.3577 31.5332 23.5481 32.8889 21.4923 32.8889L13.5732 32.8889L10.7499 31.3573L7.69336 32.8889H8.60461C10.6663 32.8889 12.4796 34.2522 13.0521 36.2329L14.3307 40.656Z" fill="url(#copilot-paint1_radial_56201_15503)"></path>
+  <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint2_linear_56201_15503)"></path>
+  <path d="M29.4993 4H13.46C8.87732 4 6.12772 10.0566 4.29466 16.1132C2.12296 23.2886 -0.718769 32.8852 7.50252 32.8852H14.4282C16.4978 32.8852 18.3147 31.5168 18.8835 29.5269C20.0876 25.3143 22.1978 17.9655 23.8554 12.3712C24.6977 9.52831 25.3993 7.08673 26.4762 5.56628C27.0799 4.71385 28.086 4 29.4993 4Z" fill="url(#copilot-paint3_linear_56201_15503)"></path>
+  <path d="M18.498 44H34.5374C39.12 44 41.8696 37.9424 43.7027 31.8848C45.8744 24.7081 48.7161 15.1098 40.4948 15.1098H33.5693C31.4996 15.1098 29.6827 16.4784 29.114 18.4684C27.9098 22.6817 25.7996 30.032 24.142 35.6273C23.2996 38.4708 22.598 40.9127 21.5212 42.4335C20.9175 43.286 19.9113 44 18.498 44Z" fill="url(#copilot-paint4_radial_56201_15503)"></path>
+  <path d="M18.498 44H34.5374C39.12 44 41.8696 37.9424 43.7027 31.8848C45.8744 24.7081 48.7161 15.1098 40.4948 15.1098H33.5693C31.4996 15.1098 29.6827 16.4784 29.114 18.4684C27.9098 22.6817 25.7996 30.032 24.142 35.6273C23.2996 38.4708 22.598 40.9127 21.5212 42.4335C20.9175 43.286 19.9113 44 18.498 44Z" fill="url(#copilot-paint5_linear_56201_15503)"></path>
+  <defs>
+    <radialGradient id="copilot-paint0_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(38.005 20.5144) rotate(-129.304) scale(17.3033 16.2706)">
+      <stop offset="0.0955758" stop-color="#00AEFF"></stop>
+      <stop offset="0.773185" stop-color="#2253CE"></stop>
+      <stop offset="1" stop-color="#0736C4"></stop>
+    </radialGradient>
+    <radialGradient id="copilot-paint1_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(11.1215 32.8171) rotate(51.84) scale(15.9912 15.5119)">
+      <stop stop-color="#FFB657"></stop>
+      <stop offset="0.633728" stop-color="#FF5F3D"></stop>
+      <stop offset="0.923392" stop-color="#C02B3C"></stop>
+    </radialGradient>
+    <linearGradient id="copilot-paint2_linear_56201_15503" x1="12.5" y1="7.5" x2="14.7884" y2="33.9751" gradientUnits="userSpaceOnUse">
+      <stop offset="0.156162" stop-color="#0D91E1"></stop>
+      <stop offset="0.487484" stop-color="#52B471"></stop>
+      <stop offset="0.652394" stop-color="#98BD42"></stop>
+      <stop offset="0.937361" stop-color="#FFC800"></stop>
+    </linearGradient>
+    <linearGradient id="copilot-paint3_linear_56201_15503" x1="14.5" y1="4" x2="15.7496" y2="32.8852" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3DCBFF"></stop>
+      <stop offset="0.246674" stop-color="#0588F7" stop-opacity="0"></stop>
+    </linearGradient>
+    <radialGradient id="copilot-paint4_radial_56201_15503" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(41.3187 12.2813) rotate(109.274) scale(38.3873 45.9867)">
+      <stop offset="0.0661714" stop-color="#8C48FF"></stop>
+      <stop offset="0.5" stop-color="#F2598A"></stop>
+      <stop offset="0.895833" stop-color="#FFB152"></stop>
+    </radialGradient>
+    <linearGradient id="copilot-paint5_linear_56201_15503" x1="42.5859" y1="13.346" x2="42.5695" y2="21.2147" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0581535" stop-color="#F8ADFA"></stop>
+      <stop offset="0.708063" stop-color="#A86EDD" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+</svg>
+<rect x="84" y="818" width="487" height="46" rx="14" fill="#F1F4F7"/>
+<text x="102" y="848" fill="#2A3B4E">Connecting to the coffee machine ... ☕ Brewing.</text>
+</g>
+</g></g>
 </svg>

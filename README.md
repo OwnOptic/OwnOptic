@@ -13,7 +13,7 @@ I build agents in **Copilot Studio** and **Microsoft 365 Copilot**, connect them
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/chat-dark.svg">
-  <img alt="A chat with Copilot: it fixes a failed flow, publishes a helpdesk agent to Teams, then connects to the coffee machine." src="assets/chat-light.svg" width="100%">
+  <img alt="A chat with Copilot: it fixes a failed flow, publishes a helpdesk agent to Teams, sums up unread emails, finds out who named a flow badly, then connects to the coffee machine." src="assets/chat-light.svg" width="100%">
 </picture>
 
 ## Try something 🎁
