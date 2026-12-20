@@ -196,7 +196,7 @@ text { font: 19px 'Segoe UI', Inter, Helvetica, Arial, sans-serif }
     </linearGradient>
   </defs>
 </svg>
-<rect x="84" y="420" width="574" height="46" rx="14" fill="#F1F4F7"/>
-<text x="102" y="450" fill="#2A3B4E">I have no tool for that. Escalating to a human: Elliot ☕</text>
+<rect x="84" y="420" width="487" height="46" rx="14" fill="#F1F4F7"/>
+<text x="102" y="450" fill="#2A3B4E">Connecting to the coffee machine ... ☕ Brewing.</text>
 </g>
 </svg>

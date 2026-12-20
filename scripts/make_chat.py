@@ -11,7 +11,7 @@ CHAT = [
     ("me", 4.5, ["Nice. Publish the helpdesk agent to Teams."]),
     ("copilot", 5.8, ["Done 🚀 People are already asking it about printers."]),
     ("me", 8.0, ["And my coffee?"]),
-    ("copilot", 9.2, ["I have no tool for that. Escalating to a human: Elliot ☕"]),
+    ("copilot", 9.2, ["Connecting to the coffee machine ... ☕ Brewing."]),
 ]
 LOOP = 16                    # seconds before the conversation starts over
 
