@@ -1,95 +1,96 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Elliot Margot, Microsoft MVP for Microsoft 365 Copilot and Copilot Studio" src="assets/header-light.svg" width="100%">
+  <img alt="Elliot Margot, Microsoft MVP for Microsoft 365 Copilot and Copilot Studio. Copilot connected to Copilot Studio, GitHub Copilot, Microsoft Foundry, Power Automate, Dataverse and Teams." src="assets/header-light.svg" width="100%">
 </picture>
 
 <p align="center">
-  <img alt="Hi, I'm Elliot! Microsoft MVP for Copilot Studio. Agents on Copilot Studio and Foundry. I build agents that ship. Based in Lausanne, Switzerland." src="assets/typing.svg" width="100%">
+  <img alt="Hi, I'm Elliot! Microsoft MVP for Microsoft 365 Copilot. I build agents in Copilot Studio. I teach Copilot new skills. Based in Lausanne, Switzerland." src="assets/typing.svg" width="100%">
 </p>
 
-## I teach AI agents to do real work 🤖⚡
+## I teach Copilot to do real work 🤖⚡
 
-```
-I build agents in Copilot Studio and Microsoft Foundry,
-wire them into the Power Platform, and write
-Model Context Protocol (MCP) servers so AI assistants
-can touch real systems without breaking them.
-Mostly. Here's a normal Tuesday:
-```
+I build agents in **Copilot Studio** and **Microsoft 365 Copilot**, connect them to the **Power Platform**, and write Model Context Protocol (MCP) servers so they can reach real systems without breaking them. Mostly.
 
-<p align="center">
-  <img alt="A terminal: an agent fixes a failed flow, publishes a helpdesk agent to Teams, then runs out of coffee and escalates to Elliot." src="assets/terminal.svg" width="100%">
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/chat-dark.svg">
+  <img alt="A chat with Copilot: it fixes a failed flow, publishes a helpdesk agent to Teams, then escalates a coffee request to Elliot." src="assets/chat-light.svg" width="100%">
+</picture>
 
-<p align="center">
-  <img alt="Copilot Studio" src="https://img.shields.io/badge/Copilot_Studio-2A3B4E?style=flat-square&logo=microsoft&logoColor=white">
-  <img alt="Microsoft Foundry" src="https://img.shields.io/badge/Microsoft_Foundry-2A3B4E?style=flat-square&logo=microsoftazure&logoColor=white">
-  <img alt="Microsoft 365 Copilot" src="https://img.shields.io/badge/Microsoft_365_Copilot-2A3B4E?style=flat-square&logo=microsoft&logoColor=white">
-  <img alt="Power Platform" src="https://img.shields.io/badge/Power_Platform-2A3B4E?style=flat-square&logo=powerautomate&logoColor=white">
-  <img alt="Model Context Protocol" src="https://img.shields.io/badge/Model_Context_Protocol-F26F21?style=flat-square&logo=anthropic&logoColor=white">
-  <img alt="Python" src="https://img.shields.io/badge/Python-F26F21?style=flat-square&logo=python&logoColor=white">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-F26F21?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-F26F21?style=flat-square&logo=gnometerminal&logoColor=white">
-</p>
+## Try something 🎁
 
-<details>
+| Project | What you get |
+| --- | --- |
+| [**free-m365-copilot-agents**](https://github.com/OwnOptic/free-m365-copilot-agents) | Six free agents for Microsoft 365 Copilot. Import in Teams, done. |
+| [**agent-preflight**](https://github.com/OwnOptic/agent-preflight) | Checks a Microsoft agent for risks before it takes off. |
+| [**power-platform-mcp**](https://github.com/OwnOptic/power-platform-mcp) | Build, run and debug flows and Copilot Studio agents by asking. |
+| [**powerplatform-solution-mcp**](https://github.com/OwnOptic/powerplatform-solution-mcp) | Drop in a Power Platform solution and ask what is inside. |
+| [**deckproof-mcp**](https://github.com/OwnOptic/deckproof-mcp) | Your PowerPoint template in, clean slides out. |
+| [**forecast-mcp**](https://github.com/OwnOptic/forecast-mcp) | Delivery dates and budgets with real odds. |
+
+## Copilot in the community 🤝
+
+- **Skill for agents:** [Copilot API Plugin Readiness](https://github.com/microsoft/cat-agent-skills/pull/444), in Microsoft's cat-agent-skills
+- **Copilot component:** [Agent Instructions Review](https://github.com/pnp/spfx-copilot-components/pull/107), for the SharePoint Framework
+- **Dashboard card:** [Copilot Prompt Tips](https://github.com/pnp/sp-dev-fx-aces/pull/284), for Viva Connections
+- **Script:** [Microsoft 365 Copilot license report](https://github.com/pnp/script-samples/pull/1067)
+- **Article:** [One Copilot Studio agent for chat and phone](https://github.com/pnp/blog/pull/2426)
+- **Hands-on lab, in French:** [Build a Copilot Studio agent, step by step](https://ownoptic.github.io/lab-agent-accueil/)
+
+## Me, in Python 🐍
+
+<details open>
   <summary><b>Building</b> 🛠️</summary>
 
 ```py
-import myself as Elliot
-
 class Building(Elliot):
-    def __init__(self):
-        super().__init__()
 
-    def stack(self):
-        self.agents = ("Copilot Studio", "Microsoft 365 Copilot", "Microsoft Foundry")
-        self.automation = ("Power Automate", "Power Apps", "Dataverse")
-        self.languages = ("Python", "TypeScript", "PowerShell")
-        self.specialities = ("Multi-agent design", "Retrieval over company knowledge",
-                             "Agent governance", "MCP servers")
+    copilot = [
+        "Microsoft 365 Copilot",
+        "Copilot Studio",
+        "GitHub Copilot",
+    ]
 
-    def open_source(self):
-        self.mcp_servers = {
-            "power-platform-mcp": "Claude builds and debugs your flows and agents",
-            "deckproof-mcp": "Your PowerPoint template in, spec-clean slides out",
-            "forecast-mcp": "Monte Carlo dates and budgets, so 'two weeks' comes with odds",
-            "powerplatform-solution-mcp": "Chat with a Power Platform solution .zip",
-        }
-        self.governance = "agent-preflight"      # checks an agent before it takes off
-        self.freebies = "free-m365-copilot-agents"  # import in Teams, done
+    platform = [
+        "Microsoft Foundry",
+        "Power Automate",
+        "Power Apps",
+        "Dataverse",
+    ]
 
-    def community(self):
-        self.labs = ("advent-2026-labs", "lab-agent-accueil", "stop-reading-dashboards-demo")
-        self.contributions = ("pnp/script-samples", "pnp/blog")
+    languages = [
+        "Python",
+        "TypeScript",
+        "PowerShell",
+    ]
+
+    good_at = [
+        "Teams of agents",
+        "Answers from company knowledge",
+        "Agent governance",
+    ]
 ```
 </details>
 
-<details>
+<details open>
   <summary><b>Myself</b> 🙋‍♂️</summary>
 
 ```py
-from switzerland import Lausanne
+class Myself(Elliot):
 
-class Myself(Person):
-    def __init__(self):
-        super().__init__()
+    home = "Lausanne, Switzerland"
+    award = "Microsoft Most Valuable Professional (MVP)"
+    speaks = ["English", "French", "German"]
+    fuel = "coffee"
 
-    def life(self):
-        self.languages = ["English", "French", "German"]  # all native, pick one
-        self.location = Lausanne                         # yes, the lake view helps
-        self.award = "Microsoft Most Valuable Professional (MVP), Microsoft 365 Copilot & Copilot Studio"
-        self.fun_fact = ("I once told a CEO I learn fast. He laughed and said everyone says that. "
-                         "Two years later Microsoft named me an MVP.")
-        self.fuel = "coffee"                             # see terminal above
-
-    def contact(self):
-        self.website = "https://www.e-margot.ch"
-        self.linkedin = "https://www.linkedin.com/in/elliot-margot-52742a156/"
-        self.collaborations = self.linkedin
+    def say_hello(self):
+        return "https://www.e-margot.ch"
 ```
 </details>
-<br>
+
+<p align="center">
+  <a href="https://www.e-margot.ch"><b>Website</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/elliot-margot-52742a156/"><b>LinkedIn</b></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OwnOptic/OwnOptic/output/snake-dark.svg">
