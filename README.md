@@ -38,54 +38,51 @@ I build agents in **Copilot Studio** and **Microsoft 365 Copilot**, connect them
 
 ## Me, in Python 🐍
 
-<details open>
-  <summary><b>Building</b> 🛠️</summary>
-
 ```py
-class Building(Elliot):
-
-    copilot = [
-        "Microsoft 365 Copilot",
-        "Copilot Studio",
-        "GitHub Copilot",
-    ]
-
-    platform = [
-        "Microsoft Foundry",
-        "Power Automate",
-        "Power Apps",
-        "Dataverse",
-    ]
-
-    languages = [
-        "Python",
-        "TypeScript",
-        "PowerShell",
-    ]
-
-    good_at = [
-        "Teams of agents",
-        "Answers from company knowledge",
-        "Agent governance",
-    ]
-```
-</details>
-
-<details open>
-  <summary><b>Myself</b> 🙋‍♂️</summary>
-
-```py
-class Myself(Elliot):
+class Elliot(Human):
+    """Microsoft MVP. Teaches Copilot to do real work."""
 
     home = "Lausanne, Switzerland"
     award = "Microsoft Most Valuable Professional (MVP)"
     speaks = ["English", "French", "German"]
-    fuel = "coffee"
+    fuel = "coffee ☕"
+
+    builds_with = [
+        "Microsoft 365 Copilot",
+        "Copilot Studio",
+        "GitHub Copilot",
+        "Microsoft Foundry",
+        "Power Platform",
+    ]
+
+    writes = ["Python", "TypeScript", "PowerShell"]
+
+    good_at = [
+        "Teams of agents that work together",
+        "Answers from company knowledge",
+        "Agents that are safe to ship",
+    ]
+
+    def ask(self, question):
+        if "coffee" in question.lower():
+            return "Connecting to the coffee machine ... ☕"
+        if "agent" in question.lower():
+            return "Yes. Copilot Studio is already open."
+        return "Let me ask Copilot."
 
     def say_hello(self):
         return "https://www.e-margot.ch"
 ```
-</details>
+
+```pycon
+>>> elliot = Elliot()
+>>> elliot.ask("Can you build us an agent?")
+'Yes. Copilot Studio is already open.'
+>>> elliot.ask("Coffee first?")
+'Connecting to the coffee machine ... ☕'
+>>> elliot.say_hello()
+'https://www.e-margot.ch'
+```
 
 <p align="center">
   <a href="https://www.e-margot.ch"><b>Website</b></a> &nbsp;·&nbsp;
