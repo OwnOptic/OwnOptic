@@ -86,7 +86,8 @@ class Elliot(Human):
 
 <p align="center">
   <a href="https://www.e-margot.ch"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/elliot-margot-52742a156/"><b>LinkedIn</b></a>
+  <a href="https://www.linkedin.com/in/elliot-margot-52742a156/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@elliotmargot"><b>YouTube</b></a>
 </p>
 
 <picture>
